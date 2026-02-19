@@ -21,7 +21,7 @@ int main() {
   c2.code = "CPE312";
   c2.units = 3;
   c2.score = 1.75;
-  
+
   cout << c1.title << endl;
   cout << c2.title << endl;
 } 
